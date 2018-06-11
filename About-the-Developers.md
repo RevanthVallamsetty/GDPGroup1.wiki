@@ -16,16 +16,8 @@
 
 Varshitha Guntakandla<br/>
 
-
-**Swathi Dasari **</br> 
-GitHub Username : Dasari Swathi </br>
-link to Github: https://github.com/DasariSwathi </br>
-Strengths : My strengths are working with team effectively and  knowledge on  Android, core Java , My SQL, HTML, CSS. </br>
-Interests : I am Interested in developing web application and computer programming.</br>
-
-
-**Swathi Dasari**<br>
-Github Username : DasariSwathi <br>
-link to Github: https://github.com/DasariSwathi<br>
+## **Swathi Dasari**<br>
+**Github Username :** DasariSwathi <br>
+**link to Github:** https://github.com/DasariSwathi <br>
 I am Swathi Dasari from Vijayawada(India) . I had completed my under graduation in Electrical and Electronics Engineering and worked as an MATLAB developer for 2 years. My strengths are working with team effectively and  knowledge on  Android, core Java , My SQL, HTML, CSS and My interests are developing web application and computer programming.<br>
 
