@@ -7,7 +7,13 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Experience in java and web technologies like HTML,CSS,Javascript, Node JS.<br/>
 **Areas of interest :** Performance and security in databases.<br/>
 
-Ashok Atkuri<br/>
+## **Ashok Atkuri**<br/>
+**GitHub Username :** aatkuri<br/>
+**Link to GitHub :** https://github.com/aatkuri <br/>
+**Strengths :** Problem solving, Debugging, flexibility and good team player <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;Good Knowlegde in developing web applications using ASP.Net, Node.js, Javascript etc...<br/>
+**Areas of interest :** AI and Cybersecurity.<br/>
+
 Varshitha Guntakandla<br/>
 
 
