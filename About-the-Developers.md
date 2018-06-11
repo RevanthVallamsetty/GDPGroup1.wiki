@@ -1,6 +1,6 @@
 
-**Group 1:**
-# **Revanth Vallamsetty**<br/>
+**# Group 1:**
+**## Revanth Vallamsetty**<br/>
 **GitHub Username :** Revanth Vallamsetty<br/>
 **Link to GitHub :** https://github.com/RevanthVallamsetty <br/>
 **Strengths :** Database design and Implementation. Have Experience with Oracle,MySQL. <br/>
