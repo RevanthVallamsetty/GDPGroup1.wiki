@@ -12,7 +12,7 @@
 **Link to GitHub :** https://github.com/aatkuri <br/>
 **Strengths :** Problem solving, Debugging, flexibility and good team player <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;Good knowledge in developing web applications using ASP.Net, Node.js, Javascript etc...<br/>
-**Areas of interest :** AI and Cybersecurity.<br/>
+**Areas of interest :** AI and IoT.<br/>
 
 Varshitha Guntakandla<br/>
 
