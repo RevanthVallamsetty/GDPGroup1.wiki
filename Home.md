@@ -1,1 +1,1 @@
-Welcome to the GDPGroup1 wiki!
+Link to about the developers: https://github.com/RevanthVallamsetty/GDPGroup1/wiki/About-the-Developers 
