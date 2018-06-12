@@ -14,7 +14,14 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Good knowledge in developing web applications using ASP.Net, Node.js, Javascript etc...<br/>
 **Areas of interest :** AI and IoT.<br/>
 
-Varshitha Guntakandla<br/>
+
+## **Varshitha Guntakandla**<br/>
+**GitHub Username :** Varshitha15<br/>
+**Link to GitHub :** https://github.com/Varshitha15 <br/>
+**Strengths :** Analytical thinking and attention to details.<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;Solving problems using programming languages like C,Java etc...<br/>
+**Areas of interest :** Interest in learning Scripting languages like python and also in machine learning.
+<br/>
 
 ## **Swathi Dasari**<br>
 **Github Username :** DasariSwathi <br>
