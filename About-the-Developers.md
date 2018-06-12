@@ -19,7 +19,7 @@
 **GitHub Username :** Varshitha15<br/>
 **Link to GitHub :** https://github.com/Varshitha15 <br/>
 **Strengths :** Analytical thinking and attention to details.<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;Solving problems using programming languages like C,Java etc...<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;Solving problems using programming languages like C or Java<br/>
 **Areas of interest :** Interest in learning Scripting languages like python and also in machine learning.
 <br/>
 
