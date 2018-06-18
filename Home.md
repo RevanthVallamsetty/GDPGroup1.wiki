@@ -1,4 +1,4 @@
-* **Link to about the developers:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/About-the-Developers <br/>
+* **About the developers:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/About-the-Developers <br/>
 * **Problem statement:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Problem-Statement <br/>
 * **Project Charter:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Project-Charter <br/>
 * **Functional Requirements:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Functional-Requirements <br/>
