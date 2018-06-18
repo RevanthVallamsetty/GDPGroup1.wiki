@@ -1,3 +1,3 @@
 **Link to about the developers:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/About-the-Developers <br/>
 **Problem statement:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Problem-Statement <br/>
-**Project Charter: **https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Project-Charter
+**Project Charter:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Project-Charter
