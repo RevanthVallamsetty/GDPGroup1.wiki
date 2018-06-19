@@ -13,7 +13,9 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 * Manage Office Hours
 * Check Messages
 * Add Alert Messages
+* Confirm/Reject Appointment
 
 ### Student:
 * Check Office hours
 * Leave Message
+* Schedule an Appointment
