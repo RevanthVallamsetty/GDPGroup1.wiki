@@ -73,13 +73,14 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 **Use case scenario 5:**  
 **Use case name:** View messages  
 **Story:**	faculty should be able to view messages left by his/her students.<br>
-**Primary Actor:**	Faculty 
+**Primary Actor:**	Faculty <br>
 **Level:**	User goal  
 **Scope:**	System  
 **Normal sequence:**  	
 1.  After login faculty should be able to click on view messages.
 2.  The faculty is navigated to view messages page.
-3.  Messages read by faculty should be archived.
+3.  List of messages should be displayed to faculty and unread messages should be have different color.
+4.  Messages read by faculty should be archived.
 
  **Use case scenario 6:(enhancement)**  
 **Use case name:** Adding students  
