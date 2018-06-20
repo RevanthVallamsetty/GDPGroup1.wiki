@@ -19,3 +19,76 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 * Check Office hours
 * Leave Message
 * Schedule an Appointment
+
+# Use case Scenarios: #  
+
+
+**Use case scenario 1:**  
+**Use case name:**    Faculty Registration  
+**Story:**            Faculty should create an account to access the system.   
+**Primary Actor:**    Faculty  
+**Level:**            User goal  
+**Scope:**            System level  
+**Normal sequences:**  
+1. The faculty was able to create a new account.  
+2. The application opens registration form that includes 919Number(Username), email address, password.  
+3. Faculty enters details and submits.  
+4. The faculty is authenticated based on 919Number and a new account is created for if authentication is a success.
+                 
+**Use case scenario 2:**  
+**Use case name:** Login  
+**Story:**	Faculty provides 919Number and password to login. The application authorizes and navigates to faculty dashboard on success.  
+**Primary Actor:**	Faculty  
+**Level:**	User goal  
+**Scope:**	System  
+**Normal sequence:**  	
+1.	Faculty should enter his/her unique user id.  
+2.	Faculty should enter his/her password.  
+3.	On submit, the application should navigate to dashboard if login is a success.
+
+ **Use case scenario 3:**  
+**Use case name:** Schedule Office hours  
+**Story:**	Faculty should be able to schedule his office hours into the system.
+**Primary Actor:**	Faculty  
+**Level:**	User goal  
+**Scope:**	System  
+**Normal sequence:**  	
+1.  After login faculty selects schedule office hours that redirects to the schedule page.
+2.  In the schedule, page faculty enters his/her office hours and submits.
+3.  submitted schedule should be saved to the database and reflected for the student.
+
+
+ **Use case scenario 4:**  
+**Use case name:** Updating Office hours  
+**Story:**	Faculty should be able to update office hours if there is already an entry.
+**Primary Actor:**	Faculty  
+**Level:**	User goal  
+**Scope:**	System  
+**Normal sequence:**  	
+1.  After login faculty should be able to see scheduled office hours if he/she already created a schedule.
+2.  Editing of the existing schedule should be enabled for the faculty.
+2.  Faculty saves the updated changes and these should be persisted in the database.
+3.  The updated schedule should be reflected for the student.
+
+**Use case scenario 5:**  
+**Use case name:** View messages  
+**Story:**	faculty should be able to view messages left by his/her students.
+**Primary Actor:**	Faculty 
+**Level:**	User goal  
+**Scope:**	System  
+**Normal sequence:**  	
+1.  After login faculty should be able to click on view messages.
+2.  The faculty is navigated to view messages page.
+3.  Messages read by faculty should be archived.
+
+ **Use case scenario 6:(enhancement)**  
+**Use case name:** Adding students  
+**Story:**	Faculty should be able to add the respective students of the sections he/she teaches.
+**Primary Actor:**	Faculty  
+**Level:**	User goal  
+**Scope:**	System  
+**Normal sequence:**  	
+1.  After login faculty should be able to add students.
+2.  Faculty should be able to pull the students based on the sections or add 919# of students either using CSV or excel.
+2.  These 919# should be stored in the database.
+3.  These are used to match students while booking appointments or leaving messages.
