@@ -3,5 +3,6 @@
 * **Project Charter:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Project-Charter <br/>
 * **Functional Requirements:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Functional-Requirements <br/>
 * **Use Cases:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases <br/>
-* **Prototypes:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Proposed-Prototypes
+* **Prototypes:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Proposed-Prototypes <br/>
+* **Client meeting minutes:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Client-meetings
 
