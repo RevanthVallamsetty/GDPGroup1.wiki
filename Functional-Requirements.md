@@ -8,6 +8,9 @@
 * The system MUST provide an option to book an appointment at a particular time and date
 * The system MUST NOT be able to open any other websites or applications expect the current one 
 * The system MUST NOT book 2 appointments at the same time.
+* The system SHALL take a picture of the student while booking to avoid masquerading as another student
+* The system MUST validate the entered #919 
+* 
 
 
 # Admin Functional Requirements 
@@ -24,6 +27,7 @@
 *  The system MUST navigate from one page to other with ease
 *  The system MAY provide a clear difference between read and unread messages.
 *  The system SHOULD let admin add students into the database.
-*  The system MUST have a user-friendly UI 
+*  The system MUST have a user-friendly UI regarding colors, buttons, textfields etc..
+*  The system SHALL NOT store passwords in plain text in the database
  
 
