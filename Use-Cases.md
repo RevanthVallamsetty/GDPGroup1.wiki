@@ -20,7 +20,7 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 * Leave Message
 * Schedule an Appointment
 
-# Use case Scenarios: #  
+# Use Case Scenarios: #  
 
 
 **Use case scenario 1:**  
