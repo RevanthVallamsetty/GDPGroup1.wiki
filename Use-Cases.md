@@ -48,7 +48,7 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 
  **Use case scenario 3:**  
 **Use case name:** Schedule Office hours  
-**Story:**	Faculty should be able to schedule his office hours into the system.
+**Story:**	Faculty should be able to schedule his office hours into the system
 **Primary Actor:**	Faculty  
 **Level:**	User goal  
 **Scope:**	System  
@@ -60,7 +60,7 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 
  **Use case scenario 4:**  
 **Use case name:** Updating Office hours  
-**Story:**	Faculty should be able to update office hours if there is already an entry.
+**Story:**	Faculty should be able to update office hours if there is already an entry
 **Primary Actor:**	Faculty  
 **Level:**	User goal  
 **Scope:**	System  
@@ -72,7 +72,7 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 
 **Use case scenario 5:**  
 **Use case name:** View messages  
-**Story:**	faculty should be able to view messages left by his/her students.
+**Story:**	faculty should be able to view messages left by his/her students
 **Primary Actor:**	Faculty 
 **Level:**	User goal  
 **Scope:**	System  
@@ -83,7 +83,7 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 
  **Use case scenario 6:(enhancement)**  
 **Use case name:** Adding students  
-**Story:**	Faculty should be able to add the respective students of the sections he/she teaches.
+**Story:**	Faculty should be able to add the respective students of the sections he/she teaches
 **Primary Actor:**	Faculty  
 **Level:**	User goal  
 **Scope:**	System  
