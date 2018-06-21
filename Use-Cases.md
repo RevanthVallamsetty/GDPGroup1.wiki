@@ -79,7 +79,7 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 **Normal sequence:**  	
 1.  After login faculty should be able to click on view messages.
 2.  The faculty is navigated to view messages page.
-3.  List of messages should be displayed to faculty and unread messages should be have different color.
+3.  List of messages should be displayed to faculty and unread messages should have a different color.
 4.  Messages read by faculty should be archived.
 
  **Use case scenario 6:(enhancement)**  
@@ -93,3 +93,35 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 2.  Faculty should be able to pull the students based on the sections or add 919# of students either using CSV or excel.
 2.  These 919# should be stored in the database.
 3.  These are used to match students while booking appointments or leaving messages.
+
+**Use case scenario 7:**  
+**Use case name:** View office hours and alerts <br>
+**Story:**	Student should be able to view office hours and any alerts.<br>
+**Primary Actor:**	Student <br>
+**Level:**	User goal  
+**Scope:**	System  
+**Normal sequence:**  	
+1.  A student should be able to see office hours of the faculty.
+2.  Students should also be able to see the alert messages posted by faculty.
+3.  A student should be able to do this without login.
+
+**Use case scenario 8:**  
+**Use case name:**Schedule appointment <br>
+**Story:**	Student should be able to schedule an appointment.<br>
+**Primary Actor:**	Student <br>
+**Level:**	User goal  
+**Scope:**	System  
+**Normal sequence:**  	
+1.  A student should be able to schedule an appointment by providing his/her 919# or sid.
+2.  The system should check for conflicts and notify the student if any.
+3.  A mail should be sent to the instructor.
+
+**Use case scenario 9:**  
+**Use case name:** View office hours and alerts <br>
+**Story:**	Student should be able to leave a message to the instructor.<br>
+**Primary Actor:**	Student <br>
+**Level:**	User goal  
+**Scope:**	System  
+**Normal sequence:**  	
+1.  The student should be able to leave a message to the instructor by providing his/her 919# or sid.
+2.  The message should display on faculty dashboard in messages section.
