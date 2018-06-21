@@ -1,8 +1,8 @@
 ## **Meeting #1:**
-Date: 6/21/2018
-Time: 10:10 AM
-Location: RHCPA
-Prepared by: Revanth Vallamsetty
+Date: 6/21/2018 <br/>
+Time: 10:10 AM <br/>
+Location: RHCPA <br/>
+Prepared by: Revanth Vallamsetty <br/>
 
 **Objective:**
 To discuss more on the functionalities and project requirements.
