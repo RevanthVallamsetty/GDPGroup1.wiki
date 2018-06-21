@@ -6,3 +6,7 @@
 
 ![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/Professor's%20FirstPage.PNG)
 
+## **Notification screen of Professor's view**
+
+![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/professor%20notification.PNG)
+
