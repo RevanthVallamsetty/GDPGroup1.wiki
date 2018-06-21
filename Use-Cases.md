@@ -106,7 +106,7 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 3.  A student should be able to do this without login.
 
 **Use case scenario 8:**  
-**Use case name:**Schedule appointment <br>
+**Use case name:**  Schedule appointment <br>
 **Story:**	Student should be able to schedule an appointment.<br>
 **Primary Actor:**	Student <br>
 **Level:**	User goal  
