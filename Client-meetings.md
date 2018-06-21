@@ -1,18 +1,18 @@
 ## **Meeting #1:**
-Date: 6/21/2018 <br/>
-Time: 10:10 AM <br/>
-Location: RHCPA <br/>
-Prepared by: Revanth Vallamsetty <br/>
+**Date:** 6/21/2018 <br/>
+**Time:** 10:10 AM <br/>
+**Location:** RHCPA <br/>
+**Prepared by: **Revanth Vallamsetty <br/>
 
 **Objective:**
 To discuss more on the functionalities and project requirements.
 
 **Attendees present:**
-Patrick Immel
-Revanth Vallamsetty
-Ashok Atkuri
-Varshitha Guntakandla
-Swathi Dasari
+Patrick Immel <br/>
+Revanth Vallamsetty <br/>
+Ashok Atkuri <br/>
+Varshitha Guntakandla <br/>
+Swathi Dasari <br/>
 
 **Important Meeting notes:**
 Mr.Pat suggested going with web application instead of Ipad app.
