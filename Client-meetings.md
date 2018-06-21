@@ -2,7 +2,7 @@
 **Date:** 6/21/2018 <br/>
 **Time:** 10:10 AM <br/>
 **Location:** RHCPA <br/>
-**Prepared by: **Revanth Vallamsetty <br/>
+**Prepared by:**Revanth Vallamsetty <br/>
 
 **Objective:**
 To discuss more on the functionalities and project requirements.
