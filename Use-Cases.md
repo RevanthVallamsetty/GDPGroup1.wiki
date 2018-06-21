@@ -125,3 +125,23 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 **Normal sequence:**  	
 1.  The student should be able to leave a message to the instructor by providing his/her 919# or sid.
 2.  The message should display on faculty dashboard in messages section.
+
+**Use case scenario 10:**<br>
+**Use case name:** Capturing pictures of the important papers <br>
+**Story:** Student should be able to send the pictures of their important papers to the instructor <br>
+**Primary Actor:** Student<br>
+**Level:** User goal<br>
+**Scope:** System<br>
+**Normal sequence:**<br>
+1. Traditional method like collecting the papers from the students and maintaining the records makes the instructor work even more difficult instead of maintaining the records manually the  student should able to capture a photo of the paper and send it to the instructor by providing his/ her 919 #.<br>
+2. This message should be display on faulty dashboard in message section.
+
+**Use case scenario 11:**<br>
+**Use case name:** Displaying appointments of the students on the Instructor calendar<br>
+**Story:** All the scheduled appointments by the students should be display on the  calendar of the instructor with time.<br>
+**Primary Actor:** Instructor<br>
+**Level:** User goal<br>
+**Scope:** System<br>
+**Normal sequence :**<br>
+Whenever student books for an appointment and if it conformed it should reflect on the instructor calendar with the time. 
+
