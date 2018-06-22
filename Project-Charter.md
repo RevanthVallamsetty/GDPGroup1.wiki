@@ -2,7 +2,7 @@
 
 Iteration 1:
 
-**Project Title:**
+**Project Title:** Diversity Dashboard
 
 **Project Start Date: 06/11/2018**
 
