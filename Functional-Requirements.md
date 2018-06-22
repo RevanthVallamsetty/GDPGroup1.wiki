@@ -10,7 +10,9 @@
 * The system MUST NOT book 2 appointments at the same time.
 * The system SHALL take a picture of the student while booking to avoid masquerading as another student
 * The system MUST validate the entered #919 
-* 
+* The system MUST save a photo including the timestamp that students take it with their paper while submissions
+* The system MAY provide countdown before taking a picture.
+
 
 
 # Admin Functional Requirements 
@@ -20,14 +22,18 @@
 *  The system MUST let admin make changes in already existing schedule
 *  The system MUST let trusted other person update their schedule  
 *  The system MUST notify admin after an appointment is made
-*  The system SHOULD provide an option to reject or accept the appointments
-*  The system MUST notify when a new message is left
+*  The system SHOULD provide an option to reject or accept the appointments.
+*  The system MUST notify via email when an appointment is made.
+*  The system MUST notify when a new message is left.
 *  The system MUST let admin check the messages.
 *  The system SHOULD provide with the number of appointments made that day or week
 *  The system MUST navigate from one page to other with ease
 *  The system MAY provide a clear difference between read and unread messages.
+*  The system MUST provide all the pictures taken for submissions in order of time.
+*  The system MUST have a user-friendly UI regarding colors, buttons, text fields etc..
+*  The system MUST sync the appointments and class timings to user regular calender
 *  The system SHOULD let admin add students into the database.
-*  The system MUST have a user-friendly UI regarding colors, buttons, textfields etc..
 *  The system SHALL NOT store passwords in plain text in the database
+
  
 
