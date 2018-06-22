@@ -143,7 +143,7 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 **Level:** User goal<br>
 **Scope:** System<br>
 **Normal sequence :**<br>
-Whenever student books for an appointment and if it conformed it should reflect on the instructor calendar with the time. 
+Whenever student books for an appointment and if it confirmed it should reflect on the instructor calendar with the time. 
 
 # **Diagram:**
-![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/GDP%201%20Use%20Case%20Diagram%20.png)
+![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/Office%20Hours.png)
