@@ -4,7 +4,7 @@
 
 * The system MUST display professors schedule up to date.
 * The system MUST display their availability all the time
-* The system MUST have an option for a voice call with professor
+* The system MUST have an option for a voice or video call with professor
 * The system MUST provide an option to book an appointment at a particular time and date
 * The system MUST NOT be able to open any other websites or applications expect the current one 
 * The system MUST NOT book 2 appointments at the same time.
@@ -30,8 +30,12 @@
 *  The system MUST navigate from one page to other with ease
 *  The system MAY provide a clear difference between read and unread messages.
 *  The system MUST provide all the pictures taken for submissions in order of time.
+*  The system MUST support voice or video call feature from students.
+*  The system MUST allow user to accept or reject the call.
+*  The system MUST sync the appointments and class timings to user regular calendar
 *  The system MUST have a user-friendly UI regarding colors, buttons, text fields etc..
-*  The system MUST sync the appointments and class timings to user regular calender
+*  The system SHOULD provide basic or previous template for messages or notes.
+*  The system MAY provide suggestions while typing #919 or Sid 
 *  The system SHOULD let admin add students into the database.
 *  The system SHALL NOT store passwords in plain text in the database
 
