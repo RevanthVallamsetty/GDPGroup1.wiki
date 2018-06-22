@@ -118,13 +118,14 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 
 **Use case scenario 9:**  
 **Use case name:** Leave a message to faculty <br>
-**Story:**	Student should be able to leave a message to the instructor.<br>
+**Story:**	Student should be able to leave a message to the instructor in the form of text or video messages<br>
 **Primary Actor:**	Student <br>
 **Level:**	User goal  
 **Scope:**	System  
 **Normal sequence:**  	
-1.  The student should be able to leave a message to the instructor by providing his/her 919# or sid.
-2.  The message should display on faculty dashboard in messages section.
+1.  The student should be able to leave a message to the instructor by providing his/her 919# or sid.<br>
+2. Instead of sending the textual message students should able to send video messages to the instructor with his/her 919# number.<br>
+3.  The message should display on faculty dashboard in messages section.
 
 **Use case scenario 10:**<br>
 **Use case name:** Capturing pictures of the important papers <br>
@@ -144,6 +145,16 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 **Scope:** System<br>
 **Normal sequence :**<br>
 Whenever student books for an appointment and if it confirmed it should reflect on the instructor calendar with the time. 
+
+**Use case scenario 12:**<br>
+**Use case name:** Alert Messages <br>
+**Story:** faculty should able to notify the students with messages<br>
+**Primary Actor:** Faculty <br>
+**Level:** User goal <br>
+**Scope:** System <br>
+**Normal sequence:**<br>
+If the faculty has important message , out of station or sick etc. , he/she should able to notify the student immediately on the notification board. 
+
 
 # **Diagram:**
 ![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/Office%20Hours.png)
