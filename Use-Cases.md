@@ -117,7 +117,7 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 3.  A mail should be sent to the instructor.
 
 **Use case scenario 9:**  
-**Use case name:** View office hours and alerts <br>
+**Use case name:** Leave a message to faculty <br>
 **Story:**	Student should be able to leave a message to the instructor.<br>
 **Primary Actor:**	Student <br>
 **Level:**	User goal  
