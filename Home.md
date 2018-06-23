@@ -4,5 +4,6 @@
 * **Functional Requirements:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Functional-Requirements <br/>
 * **Use Cases:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases <br/>
 * **Prototypes:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Proposed-Prototypes <br/>
-* **Client meeting minutes:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Client-meetings
+* **Client meeting minutes:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Client-meetings <br/>
+* **List of proposed prototypes:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/List-Of-Proposed-Prototypes
 
