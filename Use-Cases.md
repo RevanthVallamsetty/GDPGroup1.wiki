@@ -7,18 +7,22 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 
 ## **Use Cases:**
 ### Faculty:
+* Faculty registration 
 * Login 
-* Manage site content
-* Add office hours
-* Manage Office Hours
-* Check Messages
-* Add Alert Messages
-* Confirm/Reject Appointment
+* Schedule office hours 
+* Updating office hours 
+* View messages 
+* Adding students
+* scheduled appointments 
+* Alert messages
+
 
 ### Student:
-* Check Office hours
-* Leave Message
-* Schedule an Appointment
+* View office hours and alerts 
+* Schedule appointment 
+* Leave a message to faculty 
+* Capturing pictures 
+
 
 # Use Case Scenarios: #  
 
@@ -31,13 +35,13 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 **Scope:**            System level  
 **Normal sequences:**  
 1. The faculty was able to create a new account.  
-2. The application opens registration form that includes 919Number(Username), email address, password.  
+2. The application opens registration form that includes Username, email address, password.  
 3. Faculty enters details and submits.  
-4. The faculty is authenticated based on 919Number and a new account is created for if authentication is a success.
+4. The faculty is authenticated based on username and a new account is created for if authentication is a success.
                  
 **Use case scenario 2:**  
 **Use case name:** Login  
-**Story:**	Faculty provides 919Number and password to login. The application authorizes and navigates to faculty dashboard on success.  
+**Story:**	Faculty provides username and password to login. The application authorizes and navigates to faculty dashboard on success.  
 **Primary Actor:**	Faculty  
 **Level:**	User goal  
 **Scope:**	System  
@@ -138,7 +142,7 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 2. This message should be displayed on a faulty dashboard in the message section.
 
 **Use case scenario 11:**<br>
-**Use case name:** Displaying appointments of the students on the Instructor calendar<br>
+**Use case name:** Faculty views scheduled appointments<br>
 **Story:** All the scheduled appointments by the students should be displayed on the  calendar of the instructor with time.<br>
 **Primary Actor:** Instructor<br>
 **Level:** User goal<br>
