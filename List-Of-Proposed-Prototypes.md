@@ -11,3 +11,5 @@ Faculty view:
 2) A screen where faculty can edit the info related to their office hours, availability and can leave a message to students.
 3) A screen where faculty can view the student appointments and can approve/reject the appointment.
 4) A screen where he can view student messages and be on a video call with a student.
+
+A fully functional prototype is also proposed to give an idea about how the interface might look.
