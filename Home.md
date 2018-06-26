@@ -6,4 +6,4 @@
 * **Prototypes:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Proposed-Prototypes <br/>
 * **Client meeting minutes:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Client-meetings <br/>
 * **List of proposed prototypes:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/List-Of-Proposed-Prototypes
-
+* **Non Functional Requirements:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Non-Functional-Requirements
