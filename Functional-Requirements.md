@@ -4,7 +4,9 @@
 
 * The system MUST display professors schedule up to date.
 * The system MUST display their availability all the time
-* The system MUST have an option for a voice or video call with professor
+* The system MUST provide an option to leave a message
+* The system SHALL have an option for a video call with professor
+* The system SHALL have an option for a voice call with professor
 * The system MUST provide an option to book an appointment at a particular time and date
 * The system MUST NOT be able to open any other websites or applications expect the current one 
 * The system MUST NOT book 2 appointments at the same time.
