@@ -15,6 +15,7 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 * Adding students
 * scheduled appointments 
 * Alert messages
+* Logout
 
 
 ### Student:
@@ -71,8 +72,8 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 **Normal sequence:**  	
 1.  After login faculty should be able to see scheduled office hours if he/she already created a schedule.
 2.  Editing of the existing schedule should be enabled for the faculty.
-2.  Faculty saves the updated changes and these should be persisted in the database.
-3.  The updated schedule should be reflected for the student.
+3.  Faculty saves the updated changes and these should be persisted in the database.
+4.  The updated schedule should be reflected for the student.
 
 **Use case scenario 5:**  
 **Use case name:** View messages  
@@ -95,8 +96,8 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 **Normal sequence:**  	
 1.  After login faculty should be able to add students.
 2.  Faculty should be able to pull the students based on the sections or add 919# of students either using CSV or excel.
-2.  These 919# should be stored in the database.
-3.  These are used to match students while booking appointments or leaving messages.
+3.  These 919# should be stored in the database.
+4.  These are used to match students while booking appointments or leaving messages.
 
 **Use case scenario 7:**  
 **Use case name:** View office hours and alerts <br>
@@ -159,6 +160,16 @@ Whenever student books for an appointment and if it confirmed it should reflect 
 **Normal sequence:**<br>
 If the faculty has important message , out of station or sick etc. , he/she should able to notify the student immediately on the notification board. 
 
+**Use case scenario 13:**  
+**Use case name:** Logout <br>
+**Story:**	Faculty clicks on Logout and his/her session is terminated.  
+**Primary Actor:**	Faculty  
+**Level:**	User goal  
+**Scope:**	System  
+**Normal sequence:**  	
+1.	When Faculty login the user session starts.  
+2.	When faculty clicks on logout the user session terminates and navigates back to login.  
+3.	On logout click if there are any unsaved changes user should be prompted before ending the session.
 
 # **Diagram:**
 ![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/Office%20Hours.png)
