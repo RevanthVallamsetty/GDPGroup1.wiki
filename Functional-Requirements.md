@@ -20,10 +20,15 @@
 
 # Admin Functional Requirements 
 
+*  The system SHALL display user, the welcome page or splash screen once a user visits the application.
+*  The system SHALL allow the user to sign up
+*  The system MUST require users SId,username,password while sign up.
 *  The system MUST provide security by password protection ie. ( by using his username and password )
-*  The system MUST let admin create the schedule
-*  The system MUST let admin make changes in already existing schedule
-*  The system MAY let trusted other people update their schedule via giving authorization 
+*  The system SHALL allow existing users to log in with username and password.
+*  The system MUST display the home page to the admin, once logged in.
+*  The system MUST allow admin create the schedule
+*  The system MUST allow admin make changes in already existing schedule
+*  The system MAY allow trusted other people update their schedule via giving authorization 
 *  The system MUST notify admin after an appointment is made
 *  The system SHOULD provide an option to reject or accept the appointments.
 *  The system SHOULD notify via email when an appointment is accepted by admin.
