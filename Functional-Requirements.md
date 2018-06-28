@@ -46,15 +46,9 @@
 *  The system SHOULD provide a basic or previous template for messages 
 *  The system SHOULD provide a basic or previous template for notes.
 *  The system MAY provide suggestions while typing SId.
-*  The system MUST have a user-friendly UI regarding colors, buttons, text fields etc..
-*  The system MUST navigate from one page to other with ease
 *  The system SHOULD let admin add students into the database.
 *  The system MUST store each and every teaching student records i.e #919, name etc
 *  The system MUST save the weeks schedule of professor with time and day
-*  The system MUST store all the messages and photos with the timestamp in the database
-*  The system MUST keep a record of all the bookings made in the database.
-*  The system MUST immediately be updated to the database if any changes made in already existing data.  
-*  The system SHALL NOT store passwords in plain text in the database.
 
 
 
