@@ -23,6 +23,13 @@
 * Avoid count operations
 * Use client-side caching
 
+**Access Limitations**
+* The professor is limited to access account until he/she provides username and password 
+* The professor is restricted to login until he/she resister with their username, password, email ID and phone number.
+* The students are restricted to add, update, modify the office hours of the faculty.
+* There is a limited access to the students while scheduling their appointments.
+* The students are not allowed to view the messages sent to the faculty by other students. 
+
 
 
 
