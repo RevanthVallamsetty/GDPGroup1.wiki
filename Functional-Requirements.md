@@ -8,6 +8,7 @@
 * The system SHALL take a picture of the student while booking to avoid masquerading as another student
 * The system MUST validate the entered SId
 * The system MUST NOT book 2 appointments at the same time.
+* The system MUST show the slot as unavailable once an appointment is made at that time
 * The system MUST provide an option to leave a message
 * The system SHALL have an option for a video call with professor
 * The system SHALL have an option for a voice call with professor
