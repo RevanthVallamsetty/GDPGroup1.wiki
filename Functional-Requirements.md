@@ -34,8 +34,6 @@
 *  The system MUST allow admin to make changes in already existing schedule
 *  The system MAY allow trusted other people update their schedule via giving authorization 
 *  The system MUST notify admin after an appointment is made
-*  The system SHOULD provide an option to reject or accept the appointments.
-*  The system SHOULD notify via email when an appointment is accepted by admin.
 *  The system SHOULD provide with the number of appointments made that day or week
 *  The system MUST sync the appointments and class timings to user regular calendar
 *  The system MUST notify when a new message is left.
@@ -47,7 +45,6 @@
 *  The system SHOULD provide a basic or previous template for notes.
 *  The system MAY provide suggestions while typing SId.
 *  The system SHOULD let admin add students into the database.
-*  The system MUST store each and every teaching student records i.e #919, name etc
 *  The system MUST save the weeks schedule of professor with time and day
 
 
