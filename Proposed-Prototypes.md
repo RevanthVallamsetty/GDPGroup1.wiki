@@ -10,3 +10,5 @@
 
 ![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/professor%20notification.PNG)
 
+## **Login Page of Admin**
+![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/login_page.png)
