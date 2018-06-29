@@ -22,3 +22,28 @@ Swathi Dasari <br/>
 
 **Next Meeting:**
 06/28/2018 Thursday at Mr.Pat's Office or RHCPA
+
+## **Meeting #2:**
+**Date:** 6/28/2018 <br/>
+**Time:** 10:10 AM <br/>
+**Location:** RHCPA <br/>
+**Prepared by:** Ashok Atkuri <br/>
+
+**Objective:**
+To discuss more on the functionalities and project requirements.
+
+**Attendees present:** <br/>
+Patrick Immel <br/>
+Revanth Vallamsetty <br/>
+Ashok Atkuri <br/>
+Varshitha Guntakandla <br/>
+Swathi Dasari <br/>
+
+**Important Meeting notes:**
+* Mr.Pat suggested that the application should show available slots for students to schedule an appointment.
+* He said he will be creating a dedicated email for manage calendar, receive emails (ex: patstore@gmail.com).
+* Once the appointment is confirmed it should show up in the calendar of the given private mail.
+* He also suggested integrating the app with google hangouts if it is possible and said to concentrate on this once the core functionalities are completed.
+
+**Next Meeting:**
+As next Thursday is a holiday we didn't schedule any meeting but we will be in communicating using emails if required.
