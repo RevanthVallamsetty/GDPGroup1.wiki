@@ -4,6 +4,7 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 ## **Actors:**
 * Students
 * Faculty (Admin)
+* system 
 
 ## **Use Cases:**
 ### Faculty:
@@ -23,6 +24,9 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 * Schedule appointment 
 * Leave a message to faculty 
 * Capturing pictures 
+
+### System:
+* Faculty's Google Calendar 
 
 
 # Use Case Scenarios: #  
@@ -170,6 +174,16 @@ If the faculty has important message , out of station or sick etc. , he/she shou
 1.	When Faculty login the user session starts.  
 2.	When faculty clicks on logout the user session terminates and navigates back to login.  
 3.	On logout click if there are any unsaved changes user should be prompted before ending the session.
+
+**Use case scenario 14:**<br>
+**Use case name:** Faculty’s Google Calendar  <br> 
+**Story:**  students’ scheduled appointments should be synchronized to the Google calendar of the advisor. <br>
+**Primary Actor:** system <br>
+**Level:** User goal <br>
+**Scope:** System <br>
+**Normal sequence :** <br>
+Student should schedule their appointment by providing their name, email ID and #919. After scheduling, the appointment details of the student is synchronized to the Google calendar.  
+
 
 # **Diagram:**
 ![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/Office%20Hours.png)
