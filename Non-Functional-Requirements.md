@@ -5,8 +5,9 @@
 
 ### Performance:
 * The system MUST be stable and should not crash under any circumstances.
-* The system should not take a long time for processing the user requests.
-* The system should give fast response to the user request.
+* The system SHOULD NOT take a long time for processing the user requests.
+* The system SHOULD give fast response to the user request.
+* The system needs to establish the video call connection without any lag.
 
 ### Security:
 * The system MUST allow only the authorized personnel to edit the content like adding a schedule, alert messages etc...
@@ -17,8 +18,9 @@
 * The System should organize with the google calendars. 
 * The data maintained by the system should be without corruption and the data should be accurate.
 * The system data should be updated regularly and it should be authenticated.
+* The System should show the message as sent by the user.
 
 ### Compatibility: 
-* The system must be compatible with the IOS devices.   
+* The system must be compatible with all tablet devices.   
 
  
