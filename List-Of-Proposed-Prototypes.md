@@ -21,3 +21,10 @@ A fully functional prototype is also proposed to give an idea about how the inte
 
 * A prototype for schedule appointment and synchronizing the created event to google calendar developed using ASP.Net and google calendar API is added to the repository. click below link to check the code. <br/>
  https://github.com/RevanthVallamsetty/GDPGroup1/tree/master/WriteCalEvent 
+
+* A simple prototype of  webcam access developed using html. Click the below link to check the code for the prototype.
+https://github.com/RevanthVallamsetty/GDPGroup1/tree/master/webcam%20access
+
+* A simple prototype of faculty registration form and login page of the faculty . Click the below link to check the code for the prototype.
+https://github.com/RevanthVallamsetty/GDPGroup1/tree/master/faculty%20registration%20form
+
