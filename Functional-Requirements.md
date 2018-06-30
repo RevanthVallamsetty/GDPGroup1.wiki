@@ -6,6 +6,7 @@
 * The system MUST display professors schedule up to date.
 * The system MUST provide an option to book an appointment at a particular time and date
 * The system SHALL take a picture of the student while booking to avoid masquerading as another student
+* The system MAY provide countdown before taking a picture.
 * The system MUST validate the entered SId
 * The system MUST NOT book 2 appointments at the same time.
 * The system MUST show the slot as unavailable once an appointment is made at that time
@@ -13,7 +14,6 @@
 * The system SHALL have an option for a video call with professor
 * The system SHALL have an option for a voice call with professor
 * The system MUST save a photo including the timestamp that students take it with their paper while submissions
-* The system MAY provide countdown before taking a picture.
 * The system MUST NOT be able to open any other websites or applications expect the current one 
 
 
@@ -33,20 +33,20 @@
 *  The system MUST display the login page when the logout is done successfully.
 *  The system MUST allow admin to create the schedule
 *  The system MUST allow admin to make changes in already existing schedule
-*  The system MAY allow trusted other people update their schedule via giving authorization 
-*  The system MUST notify admin after an appointment is made
+*  The system MAY allow trusted other people update their schedule via giving authorization
+*  The system MUST save the weeks schedule of professor with time and day. 
+*  The system MUST notify admin after an appointment is made.
 *  The system SHOULD provide with the number of appointments made that day or week
 *  The system MUST sync the appointments and class timings to user regular calendar
 *  The system MUST notify when a new message is left.
 *  The system MUST show admin messages.
 *  The system MAY provide a clear difference between read and unread messages.
 *  The system MUST provide all the pictures taken for submissions in order of time.
-*  The system SHOULD support video call feature from students.
 *  The system SHOULD provide a basic or previous template for messages 
 *  The system SHOULD provide a basic or previous template for notes.
 *  The system MAY provide suggestions while typing SId.
 *  The system SHOULD let admin add students into the database.
-*  The system MUST save the weeks schedule of professor with time and day
+
 
 
 
