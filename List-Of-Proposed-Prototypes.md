@@ -13,3 +13,8 @@ Faculty view:
 4) A screen where he can view student messages and be on a video call with a student.
 
 A fully functional prototype is also proposed to give an idea about how the interface might look.
+
+**Functional Prototypes:**
+
+Prototype for videocall functionality developed using webRTC api in javascript running on Node server. click on below link to access the code for the prototype:
+https://github.com/RevanthVallamsetty/GDPGroup1/tree/master/VideoCallHangouts 
