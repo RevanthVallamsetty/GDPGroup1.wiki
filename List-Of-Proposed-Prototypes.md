@@ -16,5 +16,8 @@ A fully functional prototype is also proposed to give an idea about how the inte
 
 **Functional Prototypes:**
 
-Prototype for videocall functionality developed using webRTC api in javascript running on Node server. click on below link to access the code for the prototype:
-https://github.com/RevanthVallamsetty/GDPGroup1/tree/master/VideoCallHangouts 
+* A prototype for video call functionality developed using webRTC API in javascript running on Node server. click below link to access the code for the prototype: <br/>
+ https://github.com/RevanthVallamsetty/GDPGroup1/tree/master/VideoCallHangouts 
+
+* A prototype for schedule appointment and synchronizing the created event to google calendar developed using ASP.Net and google calendar API is added to the repository. click below link to check the code. <br/>
+ https://github.com/RevanthVallamsetty/GDPGroup1/tree/master/WriteCalEvent 
