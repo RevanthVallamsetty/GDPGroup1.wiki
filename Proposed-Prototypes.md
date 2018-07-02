@@ -1,8 +1,8 @@
-## **Rough sketch of the first screen of App:**
+## **Welcome page of users:**
 
-![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/FirstPage.PNG)
+![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/User_Office_hours.png)
 
-## **Appointment booking page of student:**
+## **Appointment booking page of users:**
 ![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/User_Appt_booking_page.png)
 
 Filling in textfields required for making an appointment
@@ -13,7 +13,7 @@ Alerting when missing a field
 
 ![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/User_Appt_validation.png)
 
-Successful in booking a appoitment
+Successful in booking an appointment
 
 ![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/User_Appt_Success.png)
 
