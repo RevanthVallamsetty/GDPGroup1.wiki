@@ -112,9 +112,9 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 **Level:**	User goal  
 **Scope:**	System  
 **Normal sequence:**  	
-1.  A student should be able to see office hours of the faculty.
-2.  Students should also be able to see the alert messages posted by faculty.
-3.  A student should be able to do this without login.
+1.  A student should be able to see office hours of the faculty.(FR 1, 2)
+2.  Students should also be able to see the alert messages posted by faculty.(F 1,2 )
+3.  A student should be able to do this without login.(FR 1,2)
 
 ## Use case scenario 8:
 **Use case name:**  Schedule appointment <br>
@@ -123,9 +123,9 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 **Level:**	User goal  
 **Scope:**	System  
 **Normal sequence:**  	
-1.  A student should be able to schedule an appointment by providing his/her 919# or sid.
-2.  The system should check for conflicts and notify the student if any.
-3.  A mail should be sent to the instructor.
+1.  A student should be able to schedule an appointment by providing his/her sID.(FR 3,6)
+2.  The system should check for conflicts and notify the student if any. (FR 4,7,8)
+3.  A mail should be sent to the instructor.(RF 28)
 
 ## Use case scenario 9: 
 **Use case name:** Leave a message to faculty <br>
@@ -134,9 +134,9 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 **Level:**	User goal  
 **Scope:**	System  
 **Normal sequence:**  	
-1.  The student should be able to leave a message to the instructor by providing his/her 919# or sid.<br>
-2. Instead of sending the textual message students should able to send video messages to the instructor with his/her 919# number.<br>
-3.  The message should display on faculty dashboard in messages section.
+1.  The student should be able to leave a message to the instructor by providing his/her  sid.(RF 9)<br>
+2. Instead of sending the textual message students should able to send video messages to the instructor with his/her 919# number. (RF 10,11)<br>
+3.  The message should display on faculty dashboard in messages section. (RF 28)
 
 ## Use case scenario 10: <br>
 **Use case name:** Capturing pictures of the important papers <br>
@@ -145,8 +145,8 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 **Level:** User goal<br>
 **Scope:** System<br>
 **Normal sequence:**<br>
-1. A traditional method like collecting the papers from the students and maintaining the records makes the instructor work even more difficult instead of maintaining the records manually the  student should able to capture a photo of the paper and send it to the instructor by providing his/ her 919 #.<br>
-2. This message should be displayed on a faulty dashboard in the message section.
+1. A traditional method like collecting the papers from the students and maintaining the records makes the instructor work even more difficult instead of maintaining the records manually the  student should able to capture a photo of the paper and send it to the instructor by providing his/ her 919 #.<br> (RF 12)
+2. This message should be displayed on a faulty dashboard in the message section. (RF 28)
 
 ## Use case scenario 11: <br>
 **Use case name:** Faculty views scheduled appointments<br>
