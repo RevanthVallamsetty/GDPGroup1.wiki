@@ -9,6 +9,9 @@
 ## **Notification screen of Professor's view**
 
 ![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/professor%20notification.PNG)
+## **welcome Page of Admin**
+![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/welcome.png)
 
 ## **Login Page of Admin**
 ![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/login_page.png)
+
