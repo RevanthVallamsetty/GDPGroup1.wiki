@@ -1,7 +1,7 @@
 ## **System requirements:**
 | FR S.No | Description | Use case |
 |------|---------------------|-----|
-||# User Functional Requirements:||
+||**# User Functional Requirements:**||
 |1| The system MUST display their availability all the time||
 |2| The system MUST display professors schedule up to date.||
 |3| The system MUST provide an option to book an appointment at a particular time and date||
@@ -15,12 +15,8 @@
 |11|The system SHALL have an option for a voice call with professor||
 |12|The system MUST save a photo including the timestamp that students take it with their paper while submissions||
 |13|The system MUST NOT be able to open any other websites or applications expect the current one ||
-
-
-
-
-||# Admin Functional Requirements ||
-
+||||
+|| **# Admin Functional Requiremnts:**||
 |14| The system SHALL display user, the welcome page or splash screen once a user visits the application.||
 |15|The system SHALL allow the user to sign up||
 |16|The system MUST require users SId, username, password while sign up.||
