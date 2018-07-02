@@ -17,6 +17,13 @@ Successful in booking an appointment
 
 ![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/User_Appt_Success.png)
 
+## **Message sending page of users:**
+![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/User_msg.png)
+
+Sucessful in sending a message:
+
+![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/User_msg_success.png)
+
 ## **Rough sketch of Professor's view of App:**
 
 ![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/Professor's%20FirstPage.PNG)
