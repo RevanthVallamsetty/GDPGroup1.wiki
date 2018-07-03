@@ -47,8 +47,11 @@ Swathi Dasari <br/>
 * He also suggested displaying the links to different pages as tabs.
 
 **Questions to the client**
-1.Additional functional requirements
-2.What are the access requirements
+1. What are the additional functional requirements
+2. What are the access restrictions for the user
+3. Enhancement of video calling
+4. Needed the flexibility of accepting or reject an appointment
+5. What should be the security concerns 
 
 **Next Meeting:**
 As next Thursday is a holiday we didn't schedule any meeting but we will be in communicating using emails if required.
