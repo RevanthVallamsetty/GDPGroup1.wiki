@@ -11,7 +11,7 @@ Filling in textfields required for making an appointment
 
 Alerting when missing a field
 
-![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/maste/Proposed%20Prototypes(UI)r/User_Appt_validation.png)
+![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/Proposed%20Prototypes(UI)/User_Appt_validation.png)
 
 Successful in booking an appointment
 
