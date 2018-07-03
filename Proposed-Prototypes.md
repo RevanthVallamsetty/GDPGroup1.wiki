@@ -24,6 +24,14 @@ Sucessful in sending a message:
 
 ![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/User_msg_success.png)
 
+## **Paper submission page of users**
+
+![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/paper%20submission.jpeg)
+
+## **Make a call page of users**
+
+![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/make%20a%20call.jpeg)
+
 ## **Rough sketch of Professor's view of App:**
 
 ![](https://github.com/RevanthVallamsetty/GDPGroup1/blob/master/Professor's%20FirstPage.PNG)
