@@ -14,9 +14,9 @@
 |10|The system MUST have an option for a video call with professor||
 |11|The system MUST have an option for a voice call with professor||
 |12|The system MUST save a photo including the timestamp that students take it with their paper while submissions||
-|13|The system MUST NOT be able to open any other websites or applications expect the current one ||
+|13|The system SHOULD allow the student to retake a picture if it isn't clear ||
 ||||
-|| **# Admin Functional Requiremnts:**||
+|| **# Admin Functional Requirements:**||
 |14| The system MUST display user, the welcome page or splash screen once a user visits the application.||
 |15|The system MUST allow the user to sign up||
 |16|The system MUST require users SId, username, password while sign up.||
