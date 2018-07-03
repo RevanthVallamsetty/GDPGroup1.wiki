@@ -4,7 +4,6 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 ## **Actors:**
 * Students
 * Faculty (Admin)
-* system 
 
 ## **Use Cases:**
 ### Faculty:
@@ -25,10 +24,6 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 * Leave a message to faculty 
 * Capturing pictures 
 
-### System:
-* Faculty's Google Calendar 
-
-
 # Use Case Scenarios: #  
 
 
@@ -41,9 +36,8 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 **Normal sequences:** 
 1. Once the faculty visit the website , he/she can able to see the welcome home page with faculty registration (FR 14) 
 2. The faculty was able to create a new account. (FR 15)
-3. The application opens registration form that includes Username, email address, password. (FR 16) 
-4. Faculty enters details and submits.  
-5. The faculty is authenticated based on username and a new account is created for if authentication is a success.(FR 17) 
+3. The application opens registration form that includes Username, email address, password. (FR 16)  
+4. The faculty is authenticated based on username and a new account is created for if authentication is a success.(FR 17) 
                  
 ## Use case scenario 2: 
 **Use case name:** Login  
@@ -79,7 +73,7 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 1.  After login faculty should be able to see scheduled office hours if he/she already created a schedule.(FR 24)
 2.  Editing of the existing schedule should be enabled for the faculty. (FR 25, 26)
 3.  Faculty saves the updated changes and these should be persisted in the database. (FR 38)
-4.  The updated schedule should be reflected for the student.
+4.  The updated schedule should be reflected for the student.(FR 1)
 
 ## Use case scenario 5:  
 **Use case name:** View messages  
@@ -100,10 +94,8 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 **Level:**	User goal  
 **Scope:**	System  
 **Normal sequence:**  	
-1.  After login faculty should be able to add students.
-2.  Faculty should be able to pull the students based on the sections or add 919# of students either using CSV or excel.
-3.  These 919# should be stored in the database.
-4.  These are used to match students while booking appointments or leaving messages.
+1.  After login faculty should be able to add students.(FR 38)
+2.  Faculty should be able to pull the students based on the sections or add SID of students either using CSV or excel.(FR 38)
 
 ## Use case scenario 7: 
 **Use case name:** View office hours and alerts <br>
@@ -117,8 +109,8 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 3.  A student should be able to do this without login.(FR 1,2)
 
 ## Use case scenario 8:
-**Use case name:**  Schedule appointment <br>
-**Story:**	Student should be able to schedule an appointment.<br>
+**Use case name:**  synchronization of schedule appointment to google calendar  <br>
+**Story:**	Student should be able to schedule an appointment and synchronized to the Google calendar of the advisor. <br>
 **Primary Actor:**	Student <br>
 **Level:**	User goal  
 **Scope:**	System  
@@ -126,6 +118,7 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 1.  A student should be able to schedule an appointment by providing his/her sID.(FR 3,6)
 2.  The system should check for conflicts and notify the student if any. (FR 4,7,8)
 3.  A mail should be sent to the instructor.(RF 28)
+4.  Student should schedule their appointment by providing their name, email ID and SID. After scheduling, the appointment details of the student is synchronized to the Google calendar.(FR 30)
 
 ## Use case scenario 9: 
 **Use case name:** Leave a message to faculty <br>
@@ -145,7 +138,7 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 **Level:** User goal<br>
 **Scope:** System<br>
 **Normal sequence:**<br>
-1. A traditional method like collecting the papers from the students and maintaining the records makes the instructor work even more difficult instead of maintaining the records manually the  student should able to capture a photo of the paper and send it to the instructor by providing his/ her 919 #.<br> (RF 12)
+1. A traditional method like collecting the papers from the students and maintaining the records makes the instructor work even more difficult instead of maintaining the records manually the  student should able to capture a photo of the paper and send it to the instructor by providing his/ her SID. (RF 12, 13)<br> 
 2. This message should be displayed on a faulty dashboard in the message section. (RF 28)
 
 ## Use case scenario 11: <br>
@@ -155,7 +148,7 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 **Level:** User goal<br>
 **Scope:** System<br>
 **Normal sequence :**<br>
-Whenever student books for an appointment and if it confirmed it should reflect on the instructor calendar with the time. 
+Whenever student books for an appointment and if it confirmed it should reflect on the instructor calendar with the time.(FR 28, 30) 
 
 ## Use case scenario 12: <br>
 **Use case name:** Alert Messages <br>
@@ -164,7 +157,7 @@ Whenever student books for an appointment and if it confirmed it should reflect 
 **Level:** User goal <br>
 **Scope:** System <br>
 **Normal sequence:**<br>
-If the faculty has important message , out of station or sick etc. , he/she should able to notify the student immediately on the notification board. 
+If the faculty has important message , out of station or sick etc. , he/she should able to notify the student immediately on the notification board. (FR 31)
 
 ## Use case scenario 13:  
 **Use case name:** Logout <br>
@@ -173,18 +166,9 @@ If the faculty has important message , out of station or sick etc. , he/she shou
 **Level:**	User goal  
 **Scope:**	System  
 **Normal sequence:**  	
-1.	When Faculty login the user session starts.  
-2.	When faculty clicks on logout the user session terminates and navigates back to login.  
-3.	On logout click if there are any unsaved changes user should be prompted before ending the session.
-
-## Use case scenario 14: <br>
-**Use case name:** Faculty’s Google Calendar  <br> 
-**Story:**  students’ scheduled appointments should be synchronized to the Google calendar of the advisor. <br>
-**Primary Actor:** system <br>
-**Level:** User goal <br>
-**Scope:** System <br>
-**Normal sequence :** <br>
-Student should schedule their appointment by providing their name, email ID and #919. After scheduling, the appointment details of the student is synchronized to the Google calendar.  
+1.	When Faculty login the user session starts. (FR 18)
+2.	When faculty clicks on logout the user session terminates and navigates back to login. (FR 20, 21, 22) 
+3.	On logout click if there are any unsaved changes user should be prompted before ending the session.(FR 22, 23)
 
 
 # **Diagram:**
