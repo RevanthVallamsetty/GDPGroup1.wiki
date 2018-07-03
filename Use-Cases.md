@@ -1,11 +1,11 @@
 # **Use Case Diagram:**
 Use case diagram is behavior diagrams which describe a set of actions (use cases) that system or application should or can perform in association with users of the system known as actors. Each use case describes the possible actions of the user and valuable result to the users.
 
-## **Actors:**
+## Actors:
 * Students
 * Faculty (Admin)
 
-## **Use Cases:**
+## Use Cases:
 ### Faculty:
 * Faculty registration 
 * Login 
@@ -71,7 +71,7 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 **Scope:**	System  
 **Normal sequence:**  	
 1.  After login faculty should be able to see scheduled office hours if he/she already created a schedule.(FR 24)
-2.  Editing of the existing schedule should be enabled for the faculty. (FR 25, 26)
+2.  Editing of the existing schedule should be enabled for the faculty by providing some templates. (FR 25, 26, 36, 35)
 3.  Faculty saves the updated changes and these should be persisted in the database. (FR 38)
 4.  The updated schedule should be reflected for the student.(FR 1)
 
@@ -127,7 +127,7 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 **Level:**	User goal  
 **Scope:**	System  
 **Normal sequence:**  	
-1.  The student should be able to leave a message to the instructor by providing his/her  sid.(RF 9)<br>
+1.  The student should be able to leave a message to the instructor by providing his/her  sid.(RF 9, 37)<br>
 2. Instead of sending the textual message students should able to send video messages to the instructor with his/her 919# number. (RF 10,11)<br>
 3.  The message should display on faculty dashboard in messages section. (RF 28)
 
@@ -138,8 +138,10 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 **Level:** User goal<br>
 **Scope:** System<br>
 **Normal sequence:**<br>
-1. A traditional method like collecting the papers from the students and maintaining the records makes the instructor work even more difficult instead of maintaining the records manually the  student should able to capture a photo of the paper and send it to the instructor by providing his/ her SID. (RF 12, 13)<br> 
-2. This message should be displayed on a faulty dashboard in the message section. (RF 28)
+1. A traditional method like collecting the papers from the students and maintaining the records makes the instructor work even more difficult instead of maintaining the records manually the  student should able to capture a photo of the paper and send it to the instructor by providing his/ her SID. (RF 12, 13, 5)<br>
+2. The system provides the countdown before taking the picture.(FR 5) 
+3. The system provide all the pictures taken for submission in the order of the time. (FR 34)
+4. This message should be displayed on a faulty dashboard in the message section. (RF 28)
 
 ## Use case scenario 11: <br>
 **Use case name:** Faculty views scheduled appointments<br>
@@ -148,7 +150,9 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 **Level:** User goal<br>
 **Scope:** System<br>
 **Normal sequence :**<br>
-Whenever student books for an appointment and if it confirmed it should reflect on the instructor calendar with the time.(FR 28, 30) 
+1. Whenever student books for an appointment and if it confirmed it should reflect on the instructor calendar with the time.(FR 28, 30)
+2. The faculty should able to see the number of appointments scheduled in a day or week.(FR 29)  
+
 
 ## Use case scenario 12: <br>
 **Use case name:** Alert Messages <br>
