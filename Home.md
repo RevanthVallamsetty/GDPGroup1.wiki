@@ -32,8 +32,9 @@ Refer the link [Client meeting minutes](https://github.com/RevanthVallamsetty/GD
 ## Prototypes:
 * **Prototypes:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Proposed-Prototypes <br/>
 
-## Data Management Plan:
-* **Data Management Plan:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Data-Management-Plan
+## Data Management Plan:<br/>
+A data management plan or DMP is a formal document that outlines how data are to be handled both during a research project and after the project is completed. The goal of a data management plan is to consider the many aspects of data management, metadata generation, data preservation, and analysis before the project begins; this ensures that data are well-managed in the present, and prepared for preservation in the future.
+* **Data Management Plan:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Data-Management-Plan 
 
 ## About Us:
 * **About the developers:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/About-the-Developers <br/>
