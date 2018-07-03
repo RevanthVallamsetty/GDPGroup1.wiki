@@ -46,5 +46,9 @@ Swathi Dasari <br/>
 * He also suggested integrating the app with google hangouts if it is possible and said to concentrate on this once the core functionalities are completed.
 * He also suggested displaying the links to different pages as tabs.
 
+**Questions to the client**
+1.Additional functional requirements
+2.What are the access requirements
+
 **Next Meeting:**
 As next Thursday is a holiday we didn't schedule any meeting but we will be in communicating using emails if required.
