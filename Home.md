@@ -30,6 +30,7 @@ Refer the link [Client meeting minutes](https://github.com/RevanthVallamsetty/GD
 * **List of proposed prototypes:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/List-Of-Proposed-Prototypes
 
 ## Prototypes:
+A prototype is an example that serves as a basis for future models. Prototyping gives designers an opportunity to research new alternatives and test the existing design to confirm a product’s functionality prior to production. A prototype has many benefits, such as the developer and the implementer getting valuable feedback from the user even before the actual project is started.
 * **Prototypes:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Proposed-Prototypes <br/>
 
 ## Data Management Plan:<br/>
