@@ -2,7 +2,7 @@
 | FR S.No | Description | Use case |
 |------|---------------------|-----|
 ||**# User Functional Requirements:**||
-|1| The system MUST display their availability status indicator all the time|[4](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-4),[7](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-7)|
+|1<a id="FR1"></a>| The system MUST display their availability status indicator all the time|[4](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-4),[7](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-7)|
 |2| The system MUST display professors schedule up to date.|[7](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-7)|
 |3| The system MUST provide an option to book an appointment at a particular time and date|[8](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-8)|
 |4| The system MUST take a picture of the student while booking to avoid masquerading as another student|[8](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-8)|
