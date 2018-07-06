@@ -37,5 +37,10 @@ A prototype is an example that serves as a basis for future models. Prototyping 
 A data management plan or DMP is a formal document that outlines how data are to be handled both during a research project and after the project is completed. The goal of a data management plan is to consider the many aspects of data management, metadata generation, data preservation, and analysis before the project begins; this ensures that data are well-managed in the present, and prepared for preservation in the future.
 * **Data Management Plan:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Data-Management-Plan 
 
+## Link to Presentation:<br/>
+Google slide link to:
+Midterm presentation:[https://docs.google.com/presentation/d/1FFsa45nTHtPA_vFszJlZe2Avrg6glDJ0qh1TmOQ7g4A/edit#slide=id.p](https://docs.google.com/presentation/d/1FFsa45nTHtPA_vFszJlZe2Avrg6glDJ0qh1TmOQ7g4A/edit#slide=id.p)
+Final presentation:[https://docs.google.com/presentation/d/1ABmlB3h8xrE5hB4G9oKuMT-u2ctCW7ifxqiyDZ_UjiI/edit?ts=5b3e61d6#slide=id.g3cd589b3a4_1_447](https://docs.google.com/presentation/d/1ABmlB3h8xrE5hB4G9oKuMT-u2ctCW7ifxqiyDZ_UjiI/edit?ts=5b3e61d6#slide=id.g3cd589b3a4_1_447)
+
 ## About Us:
 * **About the developers:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/About-the-Developers <br/>
