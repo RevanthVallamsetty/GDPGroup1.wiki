@@ -41,7 +41,7 @@
 |35<a id="FR35"></a>|The system SHOULD provide a basic or previous template for messages|[4](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-4)| 
 |36<a id="FR38"></a>|The system SHOULD provide a basic or previous template for notes.|[4](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-4)|
 |37<a id="FR37"></a>|The system MAY provide suggestions while typing SID.|[9](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-9)|
-|38<a id="FR38"></a>| The system SHOULD let admin add students into the database.|[3](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-3),[4](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-4),[6](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-6)|
+|38<a id="FR38"></a>| The system SHOULD let admin add students into the database.|[3](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-3),[4](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-4),[6](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-6enhancement)|
 
 
 
