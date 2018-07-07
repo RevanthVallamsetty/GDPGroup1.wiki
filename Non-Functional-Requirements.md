@@ -13,6 +13,7 @@
 * The system MUST allow only the authorized personnel to edit the content like adding a schedule, alert messages etc...
 * The system MUST not show appointments, messages or other related data of a user to others. 
 * The system must secure the password and login details of the user.
+* The system MUST NOT be able to open any other websites or applications expect the current one.
 
 ### Integrity:
 * The System should organize with the google calendars. 
