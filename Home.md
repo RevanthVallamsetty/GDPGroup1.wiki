@@ -1,6 +1,7 @@
 # Project Title: Office Hours
 ## Introduction:
   Office hours helps the instructor to schedule and update office hours easily and eliminates the tedious task done using paper and helps the instructor to display important messages and alerts. It also provides a good interface for faculty and students to communicate and helps a student to schedule appointments with the instructor and these appointments will be synchronized with google calendar.
+## Project information 
 
 ## Problem statement:
    A problem statement is a brief description of the difficulties the client currently facing with the current system to do the work and explains why the current approach is inefficient and discuss the flaws and loopholes in it. <br/>
@@ -9,6 +10,12 @@ Refer the link [problem statement](https://github.com/RevanthVallamsetty/GDPGrou
 ## Project Charter:
 A project charter is a quick introduction to the problem and the motivation to solve it. It includes required functionality, roles and responsibilities, and identifies main stakeholders. In brief, it indicates the scope, objectives, and participants in a project.<br/>
 Refer the link [Project Charter](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Project-Charter) for more details. <br/>
+
+## About the developers:
+Details about all the developers in the team.<br>
+Refer the link [About the developers](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/About-the-Developers) for more details.<br/>
+
+## Design 
 
 ## Functional Requirements:
 Functional requirements define what a system or its component are supposed to work or behave. It relates to software, hardware, data manipulation, and processing and other functions that define what a system need to achieve. They specify particular results of a system and drive the application architecture of a system.<br/>
@@ -43,5 +50,4 @@ Google slide link to:
 Midterm presentation: [https://docs.google.com/presentation/d/1FFsa45nTHtPA_vFszJlZe2Avrg6glDJ0qh1TmOQ7g4A/edit#slide=id.p](https://docs.google.com/presentation/d/1FFsa45nTHtPA_vFszJlZe2Avrg6glDJ0qh1TmOQ7g4A/edit#slide=id.p) <br/>
 Final presentation: [https://docs.google.com/presentation/d/1ABmlB3h8xrE5hB4G9oKuMT-u2ctCW7ifxqiyDZ_UjiI/edit?ts=5b3e61d6#slide=id.g3cd589b3a4_1_447](https://docs.google.com/presentation/d/1ABmlB3h8xrE5hB4G9oKuMT-u2ctCW7ifxqiyDZ_UjiI/edit?ts=5b3e61d6#slide=id.g3cd589b3a4_1_447)
 
-## About Us:
-* **About the developers:** https://github.com/RevanthVallamsetty/GDPGroup1/wiki/About-the-Developers <br/>
+
