@@ -20,6 +20,13 @@ Swathi Dasari <br/>
 * He wants the app to display the messages from him on the top of the screen and notify him via email when an appointment is made.
 * A discussion on students submitting papers at his office. Mr.Pat explained the necessity of taking the photo of students when submitting their papers.
 
+**Questions to the Client**
+1. What are the functional requirements?
+2. what are the functionalities to be added to the project ?
+3. how the application should be whether a web app or mobile app ?
+4. what are security concerns?
+5. what are the non functional requirements?
+
 **Next Meeting:**
 06/28/2018 Thursday at Mr.Pat's Office or RHCPA
 
@@ -47,11 +54,11 @@ Swathi Dasari <br/>
 * He also suggested displaying the links to different pages as tabs.
 
 **Questions to the client**
-1. What are the additional functional requirements
-2. What are the access restrictions for the user
-3. Enhancement of video calling
-4. Needed the flexibility of accepting or reject an appointment
-5. What should be the security concerns 
+1. What are the additional functional requirements ?
+2. What are the access restrictions for the user ?
+3. Enhancement of video calling ?
+4. Needed the flexibility of accepting or reject an appointment ?
+5. What should be the security concerns ?
 
 **Next Meeting:**
 As next Thursday is a holiday we didn't schedule any meeting but we will be in communicating using emails if required.
