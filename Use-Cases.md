@@ -131,7 +131,7 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 2. Instead of sending the textual message students should able to send video messages to the instructor with his/her 919# number. ([FR 10](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Functional-Requirements#FR10),[11](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Functional-Requirements#FR11))<br>
 3.  The message should display on faculty dashboard in messages section. ([FR 28](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Functional-Requirements#FR28))
 
-## Use case scenario 10: <br>
+## Use case scenario 10:<br>
 **Use case name:** Capturing pictures of the important papers <br>
 **Story:** Student should be able to send the pictures of their important papers to the instructor <br>
 **Primary Actor:** Student<br>
@@ -143,7 +143,7 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 3. The system provides all the pictures taken for submission in the order of the time. ([FR 34](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Functional-Requirements#FR34))
 4. This message should be displayed on a faulty dashboard in the message section. ([RF 28](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Functional-Requirements#FR28))
 
-## Use case scenario 11: <br>
+## Use case scenario 11:<br>
 **Use case name:** Faculty views scheduled appointments<br>
 **Story:** All the scheduled appointments by the students should be displayed on the  calendar of the instructor with time.<br>
 **Primary Actor:** Instructor<br>
@@ -154,7 +154,7 @@ Use case diagram is behavior diagrams which describe a set of actions (use cases
 2. The faculty should able to see the number of appointments scheduled in a day or week. ([FR 29](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Functional-Requirements#FR29))  
 
 
-## Use case scenario 12: <br>
+## Use case scenario 12:<br>
 **Use case name:** Alert Messages <br>
 **Story:** faculty should able to notify the students with messages<br>
 **Primary Actor:** Faculty <br>
