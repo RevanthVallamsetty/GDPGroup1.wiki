@@ -1,5 +1,5 @@
 ## **System requirements:**
-| FR S.No | Description | Use case | Priority |
+| FR S.No | Description | Use case | Priority Rank|
 |------|---------------------|-----|-|
 ||**# User Functional Requirements:**||
 |1<a id="FR1"></a>| The system MUST display their availability status indicator all the time|[4](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-4),[7](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-7)|2|  
