@@ -11,8 +11,8 @@
 |7<a id="FR7"></a>| The system MUST NOT book 2 appointments at the same time.|[8](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-8)|
 |8<a id="FR8"></a>| The system MUST show the slot as unavailable once an appointment is made at that time|[8](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-8)|
 |9<a id="FR9"></a>| The system MUST provide an option to leave a message|[9](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-9)|
-|10<a id="FR10"></a>|The system MUST have an option for a video call with professor|[9](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-9)|
-|11<a id="FR11"></a>|The system MUST have an option for a voice call with professor|[9](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-9)|
+|10<a id="FR10"></a>|The system MAY have an option for a video call with professor|[9](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-9)|
+|11<a id="FR11"></a>|The system MAY have an option for a voice call with professor|[9](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-9)|
 |12<a id="FR12"></a>|The system MUST save a photo including the timestamp that students take it with their paper while submissions|[10](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-10)|
 |13<a id="FR13"></a>|The system SHOULD allow the student to retake a picture if it isn't clear |[10](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-10)|
 ||||
