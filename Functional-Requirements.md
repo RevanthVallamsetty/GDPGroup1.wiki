@@ -17,31 +17,31 @@
 |13<a id="FR13"></a>|The system SHOULD allow the student to retake a picture if it isn't clear |[10](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-10)|8|
 ||||
 || **# Admin Functional Requirements:**||
-|14<a id="FR14"></a>| The system MUST display user, the welcome page or splash screen once a user visits the application.|[1](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-1)|
-|15<a id="FR15"></a>|The system MUST allow the user to sign up|[1](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-1)|
-|16<a id="FR16"></a>|The system MUST require users SId, username, password while sign up.|[1](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-1)|
-|17<a id="FR17"></a>|The system MUST provide security by password protection ie. ( by using his username and password )|[1](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-1)|
-|18<a id="FR18"></a>|The system MUST allow existing users to log in with username and password.|[2](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-2),[13](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-13)|
-|19<a id="FR19"></a>|The system MUST display the home page to the admin, once logged in.|[2](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-2)|
-|20<a id="FR20"></a>|The system MUST allow the admin to logout from the application.|[13](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-13)|
-|21<a id="FR21"></a>|The system MUST prompt the user about the unfinished task before logging out.|[13](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-13)|
-|22<a id="FR22"></a>| The system MUST display a message when logout is done successfully.|[13](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-13)|
-|23<a id="FR23"></a>|The system MUST display the login page when the logout is done successfully.|[13](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-13)|
+|14<a id="FR14"></a>| The system MUST display user, the welcome page or splash screen once a user visits the application.|[1](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-1)|18|
+|15<a id="FR15"></a>|The system MUST allow the user to sign up|[1](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-1)|9|
+|16<a id="FR16"></a>|The system MUST require users SId, username, password while sign up.|[1](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-1)|10|
+|17<a id="FR17"></a>|The system MUST provide security by password protection ie. ( by using his username and password )|[1](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-1)|11|
+|18<a id="FR18"></a>|The system MUST allow existing users to log in with username and password.|[2](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-2),[13](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-13)|12|
+|19<a id="FR19"></a>|The system MUST display the home page to the admin, once logged in.|[2](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-2)|13|
+|20<a id="FR20"></a>|The system MUST allow the admin to logout from the application.|[13](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-13)|14|
+|21<a id="FR21"></a>|The system MUST prompt the user about the unfinished task before logging out.|[13](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-13)|15|
+|22<a id="FR22"></a>| The system MUST display a message when logout is done successfully.|[13](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-13)|16|
+|23<a id="FR23"></a>|The system MUST display the login page when the logout is done successfully.|[13](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-13)|17|
 |24<a id="FR24"></a>|The system MUST allow admin to create the schedule|[3](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-3)|1|
 |25<a id="FR25"></a>|The system MUST allow admin to make changes in already existing schedule|[4](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-4)|2|
-|26<a id="FR26"></a>|The system MAY allow trusted other people update their schedule via giving authorization|[4](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-4)|15|
+|26<a id="FR26"></a>|The system MAY allow trusted other people update their schedule via giving authorization|[4](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-4)|24|
 |27<a id="FR27"></a>|The system MUST save the weeks schedule of professor with time and day.|[3](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-3)|3| 
 |28<a id="FR28"></a>|The system MUST notify admin after an appointment is made.|[8](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-8),[9](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-9),[10](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-10),[11](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-11)|4|
-|29<a id="FR29"></a>|The system SHOULD provide with the number of appointments made that day or week|[11](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-11)|9|
+|29<a id="FR29"></a>|The system SHOULD provide with the number of appointments made that day or week|[11](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-11)|19|
 |30<a id="FR30"></a>| The system MUST sync the appointments and class timings to user regular calendar|[8](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-8),[11](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-11)|5|
 |31<a id="FR31"></a>|The system MUST notify when a new message is left.|[5](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-5),[12](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-12)|7|
 |32<a id="FR32"></a>|The system MUST show admin messages.|[5](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-5)|6|
-|33<a id="FR33"></a>|The system MAY provide a clear difference between read and unread messages.|[5](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-5)|10|
+|33<a id="FR33"></a>|The system MAY provide a clear difference between read and unread messages.|[5](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-5)|20|
 |34<a id="FR34"></a>|The system MUST provide all the pictures taken for submissions in order of time.|[10](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-10)|8|
-|35<a id="FR35"></a>|The system SHOULD provide a basic or previous template for messages|[4](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-4)|12| 
-|36<a id="FR38"></a>|The system SHOULD provide a basic or previous template for notes.|[4](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-4)|13|
-|37<a id="FR37"></a>|The system MAY provide suggestions while typing SID.|[9](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-9)|14|
-|38<a id="FR38"></a>| The system SHOULD let admin add students into the database.|[3](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-3),[4](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-4),[6](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-6enhancement)|11|
+|35<a id="FR35"></a>|The system SHOULD provide a basic or previous template for messages|[4](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-4)|21| 
+|36<a id="FR38"></a>|The system SHOULD provide a basic or previous template for notes.|[4](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-4)|22|
+|37<a id="FR37"></a>|The system MAY provide suggestions while typing SID.|[9](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-9)|23|
+|38<a id="FR38"></a>| The system SHOULD let admin add students into the database.|[3](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-3),[4](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-4),[6](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Use-Cases#use-case-scenario-6enhancement)|19|
 
 
 
