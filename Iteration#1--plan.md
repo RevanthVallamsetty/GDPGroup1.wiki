@@ -18,7 +18,7 @@
   Description: <br/>
   Potential Roadblocks: None<br/>
 
-**Task #4:** Validating the booking appointment view.<br/>
+**Task #4:** Prepare test cases to validate the views and test the iteration work<br/>
   Assigned to: Varshitha <br/>
   Description: <br/>
   Potential Roadblocks: None<br/>
