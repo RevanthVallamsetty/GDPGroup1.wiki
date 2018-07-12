@@ -46,7 +46,7 @@ A data management plan or DMP is a formal document that outlines how data are to
 Refer the link [Data Management Plan ](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Data-Management-Plan ) for more details. <br>
 
 ## Development:<br/>
-Refer the link [Development](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Development)
+refer to iteration plans here: [Iteration plans](https://github.com/RevanthVallamsetty/GDPGroup1/wiki/Iteration-Plans)
 
 ## Link to Presentation:<br/>
 Google slide link to:<br>
